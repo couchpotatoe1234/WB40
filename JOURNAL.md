@@ -1,7 +1,7 @@
 ---
 title: "WB40"
 github: "ur here already"
-description: "A wireless Backlit 40% keyboard"
+description: "A wired Backlit 40% keyboard"
 created upon: "2026-12-28"
 ---
 
