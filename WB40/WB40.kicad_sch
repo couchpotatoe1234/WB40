@@ -2467,12 +2467,6 @@
 		(uuid "00f9e701-9c84-4964-b677-f4594edac975")
 	)
 	(junction
-		(at 187.96 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "02027334-8346-4016-b9d3-5520dd7e2736")
-	)
-	(junction
 		(at 104.14 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2485,7 +2479,7 @@
 		(uuid "1058be2d-b949-4b6f-9c3f-76c7e64f8408")
 	)
 	(junction
-		(at 147.32 104.14)
+		(at 198.12 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "114deca4-627a-4be7-926e-e8fa1915b55c")
@@ -2501,12 +2495,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "13e82727-610c-486d-b13d-5f45597147f5")
-	)
-	(junction
-		(at 87.63 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "154dde1a-48f7-489a-9efd-fd81ebcdfe9a")
 	)
 	(junction
 		(at 48.26 104.14)
@@ -2533,13 +2521,13 @@
 		(uuid "1cf6fcaa-f892-4487-bc01-7afaab3be68e")
 	)
 	(junction
-		(at 130.81 104.14)
+		(at 180.34 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "206e032d-4685-4bf5-8468-17800e41f8b9")
 	)
 	(junction
-		(at 114.3 104.14)
+		(at 147.32 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "21698799-a23e-42ab-9da0-645d3eef261d")
@@ -2551,16 +2539,34 @@
 		(uuid "2e351a7e-7f4f-49cc-a83e-f8e2890c881c")
 	)
 	(junction
-		(at 81.28 104.14)
+		(at 97.79 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2f3f8fb9-5c8c-4a8f-9349-33b55faa8e00")
+	)
+	(junction
+		(at 137.16 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ff78a85-af64-425f-b797-105308ed7177")
+	)
+	(junction
+		(at 120.65 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3006fc6e-6d9c-4137-8f71-1af10c624d62")
 	)
 	(junction
 		(at 154.94 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "326a91da-ef7a-483c-b821-40439de3b68a")
+	)
+	(junction
+		(at 170.18 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "354910fe-ed88-43d5-970f-191d5247b9b8")
 	)
 	(junction
 		(at 180.34 46.99)
@@ -2585,12 +2591,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3bb70b6c-f6a6-4f32-b9f8-da23c4dbd55b")
-	)
-	(junction
-		(at 120.65 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3cb41ec2-e167-4373-9a56-129a49668e01")
 	)
 	(junction
 		(at 63.5 148.59)
@@ -2767,12 +2767,6 @@
 		(uuid "768578b9-635a-4ba7-8e73-06cb24b6344e")
 	)
 	(junction
-		(at 153.67 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76dcc832-2f1a-4af3-89a4-c52dee10bb2e")
-	)
-	(junction
 		(at 54.61 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2923,6 +2917,12 @@
 		(uuid "ab945a93-f618-491d-af8c-eaa7f5a5650e")
 	)
 	(junction
+		(at 87.63 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae1869b1-42d4-44dc-80e6-58b315bd8568")
+	)
+	(junction
 		(at 87.63 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2969,6 +2969,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bb6b9e63-7a98-4e00-b4a4-81c3b04f5e26")
+	)
+	(junction
+		(at 187.96 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb776b27-d0db-4d90-b8a4-d38a89d142e8")
 	)
 	(junction
 		(at 175.26 148.59)
@@ -3037,22 +3043,10 @@
 		(uuid "d1877d8a-5922-4c86-ac70-02deca906e68")
 	)
 	(junction
-		(at 104.14 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d4efdef6-d90e-44e8-a169-a6908ce2f4f8")
-	)
-	(junction
 		(at 93.98 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dabfb635-c272-4c2b-b13f-2418695e65b8")
-	)
-	(junction
-		(at 137.16 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dae5aedd-f5b7-432f-9277-01d4b0dbe3b7")
 	)
 	(junction
 		(at 71.12 55.88)
@@ -3067,12 +3061,6 @@
 		(uuid "de47008e-1159-4800-96db-e5ab04e89fca")
 	)
 	(junction
-		(at 71.12 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dfd7bab8-befa-42a9-a13d-b67d57f499c4")
-	)
-	(junction
 		(at 124.46 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3085,10 +3073,22 @@
 		(uuid "e5a1bc18-4a00-43cb-8b64-5d68ecd7ef49")
 	)
 	(junction
+		(at 205.74 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5e3d6db-ff6c-46ec-a527-18dc20756727")
+	)
+	(junction
 		(at 195.58 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eb718d44-32b7-4ee3-b61f-9e2d82c7c985")
+	)
+	(junction
+		(at 205.74 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebe1ceda-831d-4e44-acdd-9ed3bcf934a5")
 	)
 	(junction
 		(at 22.86 148.59)
@@ -3115,7 +3115,7 @@
 		(uuid "f8420e03-685e-433e-a37c-edd71c4e6e66")
 	)
 	(junction
-		(at 97.79 104.14)
+		(at 130.81 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8e686c4-21d9-400e-8e68-c6662b368b06")
@@ -3272,7 +3272,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 104.14) (xy 81.28 104.14)
+			(xy 64.77 104.14) (xy 215.9 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3282,13 +3282,13 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 104.14) (xy 130.81 104.14)
+			(xy 205.74 74.93) (xy 205.74 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0cb57907-426f-4da7-ae7c-26d1f7bde5ba")
+		(uuid "0f08b49a-4a20-469a-955c-bd28af54375f")
 	)
 	(wire
 		(pts
@@ -3382,6 +3382,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 74.93) (xy 187.96 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a230f3b-f3d2-433f-a234-1d72f519b4bc")
+	)
+	(wire
+		(pts
 			(xy 54.61 25.4) (xy 54.61 36.83)
 		)
 		(stroke
@@ -3389,16 +3399,6 @@
 			(type default)
 		)
 		(uuid "1ccde237-5411-418d-8c63-68e91608ea58")
-	)
-	(wire
-		(pts
-			(xy 120.65 74.93) (xy 120.65 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d99af0c-f067-4b59-bd2d-2db5f887188b")
 	)
 	(wire
 		(pts
@@ -3422,6 +3422,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 74.93) (xy 137.16 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "242a6642-8709-4561-b55b-694472a7595a")
+	)
+	(wire
+		(pts
 			(xy 21.59 74.93) (xy 21.59 93.98)
 		)
 		(stroke
@@ -3439,16 +3449,6 @@
 			(type default)
 		)
 		(uuid "27ea90cb-ef73-4351-911f-97b16afb9d48")
-	)
-	(wire
-		(pts
-			(xy 81.28 104.14) (xy 97.79 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "285f8920-89ab-480d-bd00-050cfe2967d3")
 	)
 	(wire
 		(pts
@@ -3532,13 +3532,13 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 74.93) (xy 137.16 93.98)
+			(xy 120.65 74.93) (xy 120.65 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "308bc945-3979-4020-aa64-fced6b92c0ff")
+		(uuid "303dfdba-e996-4134-8e1e-bfa7a1e71a94")
 	)
 	(wire
 		(pts
@@ -3562,7 +3562,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 96.52) (xy 114.3 93.98)
+			(xy 147.32 96.52) (xy 147.32 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3762,6 +3762,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 55.88) (xy 205.74 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55bffbf2-a5c3-453f-af43-709f6967a6d0")
+	)
+	(wire
+		(pts
 			(xy 106.68 128.27) (xy 106.68 130.81)
 		)
 		(stroke
@@ -3832,16 +3842,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 74.93) (xy 153.67 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d90c823-c4f7-4310-bd96-409e29ab2131")
-	)
-	(wire
-		(pts
 			(xy 114.3 163.83) (xy 215.9 163.83)
 		)
 		(stroke
@@ -3892,16 +3892,6 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 104.14) (xy 114.3 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ad513a2-bb58-4767-8ae2-13e255b26615")
-	)
-	(wire
-		(pts
 			(xy 120.65 25.4) (xy 120.65 36.83)
 		)
 		(stroke
@@ -3942,7 +3932,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 66.04) (xy 198.12 66.04)
+			(xy 180.34 66.04) (xy 215.9 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3982,16 +3972,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 74.93) (xy 104.14 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74f5da5b-b9fb-471f-a0db-17beeee8557c")
-	)
-	(wire
-		(pts
 			(xy 48.26 104.14) (xy 64.77 104.14)
 		)
 		(stroke
@@ -4002,7 +3982,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 58.42) (xy 198.12 55.88)
+			(xy 215.9 58.42) (xy 215.9 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4022,7 +4002,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 36.83) (xy 205.74 74.93)
+			(xy 205.74 36.83) (xy 205.74 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4089,6 +4069,16 @@
 			(type default)
 		)
 		(uuid "889f4cb7-8710-49a3-9ff6-a50023f74398")
+	)
+	(wire
+		(pts
+			(xy 170.18 74.93) (xy 170.18 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8aa04fb7-3e0d-4212-8adf-dfce61205f29")
 	)
 	(wire
 		(pts
@@ -4162,16 +4152,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 104.14) (xy 163.83 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "951e96ab-dcc8-4cbc-9643-3d9cd6ebd41c")
-	)
-	(wire
-		(pts
 			(xy 147.32 39.37) (xy 147.32 36.83)
 		)
 		(stroke
@@ -4222,7 +4202,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 96.52) (xy 97.79 93.98)
+			(xy 130.81 96.52) (xy 130.81 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4282,7 +4262,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 96.52) (xy 130.81 93.98)
+			(xy 180.34 96.52) (xy 180.34 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4302,7 +4282,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 96.52) (xy 163.83 93.98)
+			(xy 215.9 96.52) (xy 215.9 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4442,7 +4422,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 55.88) (xy 187.96 74.93)
+			(xy 187.96 36.83) (xy 187.96 74.93)
 		)
 		(stroke
 			(width 0)
@@ -4482,7 +4462,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 96.52) (xy 147.32 93.98)
+			(xy 198.12 96.52) (xy 198.12 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4562,6 +4542,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 74.93) (xy 87.63 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8513886-7cee-467a-906d-3d0d17df309e")
+	)
+	(wire
+		(pts
 			(xy 104.14 163.83) (xy 114.3 163.83)
 		)
 		(stroke
@@ -4622,16 +4612,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 36.83) (xy 187.96 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e087a43c-3982-45c9-9bec-b43fbf8041fc")
-	)
-	(wire
-		(pts
 			(xy 147.32 66.04) (xy 163.83 66.04)
 		)
 		(stroke
@@ -4652,16 +4632,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 74.93) (xy 87.63 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4f2cef4-cd9b-4fd8-b3f5-5246673f2df5")
-	)
-	(wire
-		(pts
 			(xy 104.14 148.59) (xy 114.3 148.59)
 		)
 		(stroke
@@ -4669,16 +4639,6 @@
 			(type default)
 		)
 		(uuid "e52dd750-7df0-4ce6-9cc0-b42d59f2c932")
-	)
-	(wire
-		(pts
-			(xy 130.81 104.14) (xy 147.32 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e58064c1-3b60-460d-a3b5-2179dd2aaa37")
 	)
 	(wire
 		(pts
@@ -4759,16 +4719,6 @@
 			(type default)
 		)
 		(uuid "f38a51f7-dbf7-460b-b97f-0ab2c9f0a56c")
-	)
-	(wire
-		(pts
-			(xy 71.12 74.93) (xy 71.12 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5b4826d-4b89-4b5c-9653-72ff97a6c5c9")
 	)
 	(wire
 		(pts
@@ -4882,7 +4832,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 96.52) (xy 81.28 93.98)
+			(xy 97.79 96.52) (xy 97.79 93.98)
 		)
 		(stroke
 			(width 0)
@@ -5292,7 +5242,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 97.79 100.33 90)
+		(at 130.81 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5303,7 +5253,7 @@
 		(fields_autoplaced yes)
 		(uuid "00ab64b7-9e52-4b68-9bc7-beee43da4585")
 		(property "Reference" "D40"
-			(at 100.33 99.0599 90)
+			(at 133.35 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5314,7 +5264,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 100.33 101.5999 90)
+			(at 133.35 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5325,7 +5275,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 97.79 100.33 0)
+			(at 130.81 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5336,7 +5286,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 97.79 100.33 0)
+			(at 130.81 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5347,7 +5297,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 97.79 100.33 0)
+			(at 130.81 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5358,7 +5308,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 97.79 100.33 0)
+			(at 130.81 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5369,7 +5319,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 97.79 100.33 0)
+			(at 130.81 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5426,7 +5376,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 125.73 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5610,7 +5560,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 43.18 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5794,7 +5744,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 110.49 130.048 90)
 			(hide yes)
 			(show_name no)
@@ -5876,7 +5826,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 92.202 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -6030,7 +5980,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 109.22 93.98 0)
+		(at 142.24 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6041,7 +5991,7 @@
 		(fields_autoplaced yes)
 		(uuid "0a195aa3-bd9d-4bf2-8135-25a8ff48f5a4")
 		(property "Reference" "SW41"
-			(at 109.22 86.36 0)
+			(at 142.24 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6051,7 +6001,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 109.22 88.9 0)
+			(at 142.24 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6060,8 +6010,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 109.22 88.9 0)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+			(at 142.24 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6072,7 +6022,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 88.9 0)
+			(at 142.24 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6083,7 +6033,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 109.22 93.98 0)
+			(at 142.24 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6110,7 +6060,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 92.71 93.98 0)
+		(at 125.73 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6121,7 +6071,7 @@
 		(fields_autoplaced yes)
 		(uuid "0a36533b-3084-41ad-9007-e21eef74ae55")
 		(property "Reference" "SW40"
-			(at 92.71 86.36 0)
+			(at 125.73 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6131,7 +6081,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 92.71 88.9 0)
+			(at 125.73 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6140,8 +6090,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 92.71 88.9 0)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+			(at 125.73 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6152,7 +6102,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 88.9 0)
+			(at 125.73 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6163,7 +6113,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 92.71 93.98 0)
+			(at 125.73 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6324,7 +6274,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 59.69 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -6404,7 +6354,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 142.24 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6484,7 +6434,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 59.69 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -6670,7 +6620,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
 			(at 233.68 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6746,7 +6696,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 112.522 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -6828,7 +6778,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 82.042 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -6910,7 +6860,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 153.162 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -7094,7 +7044,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 158.75 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -7248,7 +7198,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 198.12 62.23 90)
+		(at 215.9 62.23 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7259,7 +7209,7 @@
 		(fields_autoplaced yes)
 		(uuid "21bfde0f-d211-44c6-955c-40712b2a8dcb")
 		(property "Reference" "D23"
-			(at 200.66 60.9599 90)
+			(at 218.44 60.9599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7270,7 +7220,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 200.66 63.4999 90)
+			(at 218.44 63.4999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7281,7 +7231,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 198.12 62.23 0)
+			(at 215.9 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7292,7 +7242,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 198.12 62.23 0)
+			(at 215.9 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7303,7 +7253,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 198.12 62.23 0)
+			(at 215.9 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7314,7 +7264,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 198.12 62.23 0)
+			(at 215.9 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7325,7 +7275,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 198.12 62.23 0)
+			(at 215.9 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7384,7 +7334,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 175.26 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -7475,7 +7425,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 76.2 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -7555,7 +7505,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 92.71 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -7739,7 +7689,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 175.26 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -7782,6 +7732,82 @@
 			(project "WB40"
 				(path "/315987a3-ece5-4869-bcce-ff20d84a9395"
 					(reference "SW10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 234.95 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "30c27b1d-214c-4bb8-8bf6-5e004be63dec")
+		(property "Reference" "H5"
+			(at 237.49 67.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 237.49 69.8499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 234.95 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 234.95 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "WB40"
+				(path "/315987a3-ece5-4869-bcce-ff20d84a9395"
+					(reference "H5")
 					(unit 1)
 				)
 			)
@@ -7985,7 +8011,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 114.3 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -8078,7 +8104,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 21.082 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -8264,7 +8290,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 143.002 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -8344,7 +8370,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 109.22 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8426,7 +8452,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 234.442 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -8506,7 +8532,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 26.67 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8586,7 +8612,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 142.24 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -8636,7 +8662,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 76.2 93.98 0)
+		(at 92.71 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8647,7 +8673,7 @@
 		(fields_autoplaced yes)
 		(uuid "46342615-3b46-44a8-981b-3ed1c357e6a0")
 		(property "Reference" "SW39"
-			(at 76.2 86.36 0)
+			(at 92.71 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8657,7 +8683,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 76.2 88.9 0)
+			(at 92.71 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8666,8 +8692,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 76.2 88.9 0)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+			(at 92.71 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8678,7 +8704,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 88.9 0)
+			(at 92.71 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8689,7 +8715,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 76.2 93.98 0)
+			(at 92.71 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8956,7 +8982,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 185.42 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -9128,7 +9154,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 71.882 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -9208,7 +9234,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 59.69 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -9394,7 +9420,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 203.962 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -9476,7 +9502,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_6.25u"
+		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_2u"
 			(at 237.49 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -9552,7 +9578,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 224.282 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -9738,7 +9764,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
 			(at 233.68 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9812,7 +9838,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 175.26 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -9996,7 +10022,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 92.71 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10078,7 +10104,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 226.06 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10171,7 +10197,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 144.78 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10262,7 +10288,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1.5u"
 			(at 210.82 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -10344,7 +10370,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 51.562 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -10530,7 +10556,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
 			(at 255.27 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -10710,7 +10736,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 165.1 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10771,7 +10797,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 125.73 93.98 0)
+		(at 175.26 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10782,7 +10808,7 @@
 		(fields_autoplaced yes)
 		(uuid "6718cffa-5d0a-437d-82fa-809f23aa5185")
 		(property "Reference" "SW42"
-			(at 125.73 86.36 0)
+			(at 175.26 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10792,7 +10818,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 125.73 88.9 0)
+			(at 175.26 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10801,8 +10827,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 125.73 88.9 0)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+			(at 175.26 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10813,7 +10839,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 88.9 0)
+			(at 175.26 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10824,7 +10850,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 125.73 93.98 0)
+			(at 175.26 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10883,7 +10909,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 173.482 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -10965,7 +10991,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 154.94 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11058,7 +11084,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 61.722 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -11440,7 +11466,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_6.25u"
+		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_2u"
 			(at 237.49 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11516,7 +11542,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 31.242 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -11596,7 +11622,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1.5u"
 			(at 26.67 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -11678,7 +11704,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 73.66 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12050,39 +12076,41 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 193.04 55.88 0)
+		(lib_id "Mechanical:MountingHole")
+		(at 264.16 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "817367c5-e57c-4b81-b92b-cbd94a8e170e")
-		(property "Reference" "SW23"
-			(at 193.04 48.26 0)
+		(uuid "808f9ca0-c32f-4579-9667-7ed079e2115f")
+		(property "Reference" "H6"
+			(at 266.7 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "SW_Push"
-			(at 193.04 50.8 0)
+		(property "Value" "MountingHole"
+			(at 266.7 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 193.04 50.8 0)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 264.16 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12093,7 +12121,81 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 50.8 0)
+			(at 264.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 264.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "WB40"
+				(path "/315987a3-ece5-4869-bcce-ff20d84a9395"
+					(reference "H6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 210.82 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "817367c5-e57c-4b81-b92b-cbd94a8e170e")
+		(property "Reference" "SW23"
+			(at 210.82 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 210.82 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+			(at 210.82 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12104,7 +12206,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 193.04 55.88 0)
+			(at 210.82 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12161,7 +12263,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1.5u"
 			(at 26.67 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -12243,7 +12345,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
 			(at 255.27 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -12319,7 +12421,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 53.34 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12412,7 +12514,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 83.82 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12473,7 +12575,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 130.81 100.33 90)
+		(at 180.34 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12484,7 +12586,7 @@
 		(fields_autoplaced yes)
 		(uuid "87a182dc-23b7-493b-ba71-79770dc3803b")
 		(property "Reference" "D42"
-			(at 133.35 99.0599 90)
+			(at 182.88 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12495,7 +12597,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 133.35 101.5999 90)
+			(at 182.88 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12506,7 +12608,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 130.81 100.33 0)
+			(at 180.34 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12517,7 +12619,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 130.81 100.33 0)
+			(at 180.34 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12528,7 +12630,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 130.81 100.33 0)
+			(at 180.34 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12539,7 +12641,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 130.81 100.33 0)
+			(at 180.34 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12550,7 +12652,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 130.81 100.33 0)
+			(at 180.34 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12607,7 +12709,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 158.75 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -12687,7 +12789,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 43.18 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -12769,7 +12871,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 205.74 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12862,7 +12964,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 163.322 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -13150,7 +13252,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 76.2 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -13336,7 +13438,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 93.98 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13531,7 +13633,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 193.04 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13717,7 +13819,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 43.18 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13778,7 +13880,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 147.32 100.33 90)
+		(at 198.12 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13789,7 +13891,7 @@
 		(fields_autoplaced yes)
 		(uuid "a4509180-d70f-4b1e-b840-b77baa0c0ae8")
 		(property "Reference" "D43"
-			(at 149.86 99.0599 90)
+			(at 200.66 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13800,7 +13902,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 149.86 101.5999 90)
+			(at 200.66 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13811,7 +13913,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 147.32 100.33 0)
+			(at 198.12 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13822,7 +13924,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 147.32 100.33 0)
+			(at 198.12 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13833,7 +13935,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 147.32 100.33 0)
+			(at 198.12 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13844,7 +13946,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 147.32 100.33 0)
+			(at 198.12 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13855,7 +13957,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 147.32 100.33 0)
+			(at 198.12 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13914,7 +14016,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 63.5 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -14007,7 +14109,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 41.402 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -14089,7 +14191,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 122.682 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -14377,7 +14479,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 193.04 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -14459,7 +14561,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 33.02 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -14520,7 +14622,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 163.83 100.33 90)
+		(at 215.9 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14531,7 +14633,7 @@
 		(fields_autoplaced yes)
 		(uuid "b6c66d6d-156c-46e4-afc9-c61e4c0b02bb")
 		(property "Reference" "D44"
-			(at 166.37 99.0599 90)
+			(at 218.44 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14542,7 +14644,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 166.37 101.5999 90)
+			(at 218.44 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14553,7 +14655,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 163.83 100.33 0)
+			(at 215.9 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14564,7 +14666,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 163.83 100.33 0)
+			(at 215.9 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14575,7 +14677,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 163.83 100.33 0)
+			(at 215.9 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14586,7 +14688,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 163.83 100.33 0)
+			(at 215.9 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14597,7 +14699,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 163.83 100.33 0)
+			(at 215.9 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14654,7 +14756,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 158.75 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -14736,7 +14838,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 132.842 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -14818,7 +14920,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 102.362 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -14900,7 +15002,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 22.86 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -14993,7 +15095,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 195.58 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -15084,7 +15186,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 125.73 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -15164,7 +15266,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 43.18 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -15244,7 +15346,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 109.22 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -15326,7 +15428,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 134.62 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -15417,7 +15519,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 175.26 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -15603,7 +15705,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 236.22 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -15694,7 +15796,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 76.2 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -16086,7 +16188,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 125.73 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -16168,7 +16270,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 104.14 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -16259,7 +16361,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 142.24 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -16445,7 +16547,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 215.9 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -16536,7 +16638,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 92.71 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -16722,7 +16824,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 193.802 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -16802,7 +16904,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 109.22 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -16988,7 +17090,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 214.122 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -17174,7 +17276,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 124.46 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -17339,7 +17441,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 158.75 93.98 0)
+		(at 210.82 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17350,7 +17452,7 @@
 		(fields_autoplaced yes)
 		(uuid "e2d38bc7-8c65-4806-95ef-aa3c47bd409b")
 		(property "Reference" "SW44"
-			(at 158.75 86.36 0)
+			(at 210.82 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17360,7 +17462,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 158.75 88.9 0)
+			(at 210.82 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17369,8 +17471,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 158.75 88.9 0)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+			(at 210.82 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17381,7 +17483,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 88.9 0)
+			(at 210.82 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17392,7 +17494,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 158.75 93.98 0)
+			(at 210.82 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17419,7 +17521,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 114.3 100.33 90)
+		(at 147.32 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17430,7 +17532,7 @@
 		(fields_autoplaced yes)
 		(uuid "e6ca7df7-9f90-4a92-a515-a069efb2ecf7")
 		(property "Reference" "D41"
-			(at 116.84 99.0599 90)
+			(at 149.86 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17441,7 +17543,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 116.84 101.5999 90)
+			(at 149.86 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17452,7 +17554,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 114.3 100.33 0)
+			(at 147.32 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17463,7 +17565,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 114.3 100.33 0)
+			(at 147.32 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17474,7 +17576,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 114.3 100.33 0)
+			(at 147.32 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17485,7 +17587,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 114.3 100.33 0)
+			(at 147.32 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17496,7 +17598,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 114.3 100.33 0)
+			(at 147.32 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17657,7 +17759,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 59.69 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -17737,7 +17839,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1.5u"
 			(at 210.82 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -17817,7 +17919,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 43.18 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -17897,7 +17999,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
 			(at 26.67 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -17979,7 +18081,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_6.25u"
+		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_2u"
 			(at 237.49 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -18055,7 +18157,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 183.642 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -18105,7 +18207,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 81.28 100.33 90)
+		(at 97.79 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18116,7 +18218,7 @@
 		(fields_autoplaced yes)
 		(uuid "fafb9e3b-1118-46a9-8355-8a0b7c98384c")
 		(property "Reference" "D39"
-			(at 83.82 99.0599 90)
+			(at 100.33 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18127,7 +18229,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 83.82 101.5999 90)
+			(at 100.33 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18138,7 +18240,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 81.28 100.33 0)
+			(at 97.79 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18149,7 +18251,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 81.28 100.33 0)
+			(at 97.79 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18160,7 +18262,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 81.28 100.33 0)
+			(at 97.79 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18171,7 +18273,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 81.28 100.33 0)
+			(at 97.79 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18182,7 +18284,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 81.28 100.33 0)
+			(at 97.79 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18209,7 +18311,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 142.24 93.98 0)
+		(at 193.04 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18220,7 +18322,7 @@
 		(fields_autoplaced yes)
 		(uuid "fbb0bc04-27f0-4a95-b690-71afff20dede")
 		(property "Reference" "SW43"
-			(at 142.24 86.36 0)
+			(at 193.04 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18230,7 +18332,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 142.24 88.9 0)
+			(at 193.04 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18239,8 +18341,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 142.24 88.9 0)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+			(at 193.04 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18251,7 +18353,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 88.9 0)
+			(at 193.04 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18262,7 +18364,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 142.24 93.98 0)
+			(at 193.04 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
