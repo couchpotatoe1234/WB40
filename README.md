@@ -1,2 +1,2 @@
 # WB40
-wireless backlit 40% keyboarad
+wired backlit 40% keyboarad
