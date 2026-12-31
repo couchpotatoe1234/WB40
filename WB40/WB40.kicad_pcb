@@ -27056,7 +27056,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
 		(uuid "bf94dfd5-e070-4350-bc2c-ba06be5b3b32")
-		(at 190.5 29)
+		(at 190.5 28.575)
 		(descr "Footprint for Cherry MX style switches")
 		(tags "cherry mx switch")
 		(property "Reference" "SW9"
