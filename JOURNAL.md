@@ -15,3 +15,6 @@ Turns outttt, i cant make my keyboard wireless bc i need to use the raspberry pi
 ![pcbbb](images/12-29-2026-1.png)  
 ![schematics](images/12-29-2026-2.png)  
 **time spent: ~2:35 **
+
+# December 30: Finishing up the pcb layout + BOM + starting case/plate  
+After a lot of struggling to make my wiring as clean as i could, i managed to connect all the leds to their resistors, to power and gnd. without using like 50 vias per led to get around the keyboard matrix's traces. i then exported the gerbers and drill files and started upon the bom. Idk why, but it took really long to find decent component, at a decent price without an extra like 500$ of shipping which is kinda stupid. anyways, i sourced the resistors and diodes from digikey, with some of the prices being kinda funny like how i only need 22 470Ω resistors, but 25 of them is cheaper that 22 of them which incentivises me to buy more ig, but its also nice to have some extra incase i lose or break some as it would be my first time soldering smd components.

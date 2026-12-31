@@ -41976,6 +41976,14 @@
 		(uuid "0f6b0c78-e166-4069-81fc-579eefda98a6")
 	)
 	(segment
+		(start 174.52561 25.01)
+		(end 168.66561 25.01)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/VBUS")
+		(uuid "13e1f4e3-900b-41af-b375-02bced9d8f95")
+	)
+	(segment
 		(start 263.48 67.28)
 		(end 263.48 82.767588)
 		(width 0.2)
@@ -42304,6 +42312,14 @@
 		(uuid "525183d2-2d10-42ac-b091-7f8ac5d757d5")
 	)
 	(segment
+		(start 187.29061 24.585)
+		(end 174.95061 24.585)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/VBUS")
+		(uuid "5295af7f-c79b-470d-bb39-01dd82612736")
+	)
+	(segment
 		(start 122.778525 92)
 		(end 121.11648 90.337955)
 		(width 0.2)
@@ -42456,6 +42472,14 @@
 		(uuid "7f92ca0e-8606-4ba3-8866-35220e7ee559")
 	)
 	(segment
+		(start 198.62939 25.85939)
+		(end 188.565 25.85939)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/VBUS")
+		(uuid "7ffe8a12-3bf3-4b3b-90e1-d214ec374704")
+	)
+	(segment
 		(start 156.815 22.045)
 		(end 130.722208 22.045)
 		(width 0.2)
@@ -42472,14 +42496,6 @@
 		(uuid "846e6769-b802-4af4-9a35-2a18794672a1")
 	)
 	(segment
-		(start 188.14 25.85939)
-		(end 187.29061 25.01)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/VBUS")
-		(uuid "89ee7d10-945d-402e-807a-2ba344a59e03")
-	)
-	(segment
 		(start 87 28.5)
 		(end 85.5 27)
 		(width 0.2)
@@ -42494,14 +42510,6 @@
 		(layer "B.Cu")
 		(net "/VBUS")
 		(uuid "8a7b1c85-0f92-4c5a-b3e4-76d4cba9baae")
-	)
-	(segment
-		(start 198.62939 25.85939)
-		(end 188.14 25.85939)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/VBUS")
-		(uuid "8a84f406-f8ae-4e7c-806e-21542fe284e8")
 	)
 	(segment
 		(start 94.279125 45.2811)
@@ -42526,6 +42534,14 @@
 		(layer "B.Cu")
 		(net "/VBUS")
 		(uuid "907c6984-9bc2-4bed-99be-b1b828713259")
+	)
+	(segment
+		(start 188.565 25.85939)
+		(end 187.29061 24.585)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/VBUS")
+		(uuid "92b145c1-ff91-4c8a-bb25-969e05ebf485")
 	)
 	(segment
 		(start 123.248529 74.6)
@@ -42568,14 +42584,6 @@
 		(uuid "98e3b2dd-7d16-4bcc-b345-eef2f5030db4")
 	)
 	(segment
-		(start 187.29061 25.01)
-		(end 168.66561 25.01)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/VBUS")
-		(uuid "99d6c5fd-87e8-4a3d-ace0-f9d481fcb869")
-	)
-	(segment
 		(start 92.04061 27.485)
 		(end 90.83939 27.485)
 		(width 0.2)
@@ -42606,6 +42614,14 @@
 		(layer "B.Cu")
 		(net "/VBUS")
 		(uuid "a0827836-c17a-4588-989a-e3e0860b6626")
+	)
+	(segment
+		(start 174.95061 24.585)
+		(end 174.52561 25.01)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/VBUS")
+		(uuid "a1fc7bd5-b3d6-4fd8-a690-08208362434b")
 	)
 	(segment
 		(start 241 88.854744)
